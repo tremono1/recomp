@@ -1,0 +1,919 @@
+id|name|brand|kcal|protein|carbs|fat|fibre|servings
+peA1|Achita, kiwicha o achis||351|12.8|69.1|6.6|9.3|
+peA2|Arroz pilado o pulido cocido||115|2.4|25.2|0.1|0|
+peA3|Arroz blanco corriente||358|7.8|77.6|0.7|0|
+peA4|Arroz con cáscara||332|5.9|75.7|2|4.1|
+peA5|Avena envasada||380|13.7|71.3|4.7|0|
+peA6|Avena, hojuela cocida||54|1.3|10.9|0.5|0|
+peA7|Avena, hojuela cruda||333|13.3|72.2|4|10.6|
+peA8|Cañihua, variedad amarilla||381|15.7|62.5|7.5|0|
+peA9|Cañihua gris||356|14|64|4.5|0|
+peA10|Cañihua, hojuela de||318|14.5|61|8.9|15.5|
+peA11|Cañihua parda||355|13.8|66.2|3.5|0|
+peA12|Cebada con cáscara||284|8.4|77.5|2|17.3|
+peA13|Cebada, llunka de (morón americano)||249|1.9|77.1|0.7|17.3|
+peA14|Cebada, mashka o machica||302|8.6|77.4|0.7|10.1|
+peA15|Cebada para mote, pelada||328|8.2|73.3|1.1|0|
+peA16|Cebada tostada, harina integral||274|8.7|80.2|3.2|25.4|
+peA17|Cebada perlada o resbalada cocida||59|1|17.7|0.1|3.8|
+peA18|Cebada perlada o resbalada cruda||277|5.3|79.8|0.6|15.6|
+peA19|Cebada tostada y molida (chaquepa)||349|7.7|79.7|0.8|0|
+peA20|Chancay (bizcocho)||355|8.8|64.4|6.9|0|
+peA21|Fideo crudo fortificado con hierro||337|9.4|77.7|0.2|3.2|
+peA22|Fideo tallarín crudo fortificado con hierro||305|9.5|69.6|0.1|3.2|
+peA23|Fideo tallarín sancochado fortiticado con hierro||90|3.1|21.3|0|1.8|
+peA24|Galleta de soda (salada)||433|10.1|68|14.7|3|
+peA25|Galleta de vainilla (dulce)||434|6|74.9|12.7|1.1|
+peA26|Maíz alazán||346|8.2|72.7|3.7|0|
+peA27|Maíz alazán, jora fresca de||289|5.4|62.3|2.8|0|
+peA28|Maíz alazán, jora seca de||347|7|73.8|3.6|0|
+peA29|Maíz amarillo||355|6.7|73.6|4.8|0|
+peA30|Maíz blanco crudo||343|5.9|76.1|4|3.2|
+peA31|Maíz blanco tostado||389|7.2|82.1|4.6|0|
+peA32|Maíz cancha tostada de||342|6.7|79.8|2.7|5.2|
+peA33|Maíz, chochoca de||349|5.2|78|2.5|0|
+peA34|Maíz, grano fresco (choclo)||104|3.3|27.8|0.8|2.7|
+peA35|Maíz, germinado seco||314|6.2|67|3.2|0|
+peA36|Maíz, harina de||326|8.7|71.2|6.5|9.6|
+peA37|Maiz, maicena||365|0.3|91.3|0.1|0.9|
+peA38|Maíz, morado sin coronta||355|7.3|76.2|3.4|0|
+peA39|Maíz, mote de (sancochado)||103|2.6|21.1|1.3|0|
+peA40|Maíz, pachuco de||349|7.3|73.5|3.9|0|
+peA41|Maíz, para mote pelado||349|5.9|78.3|2.1|0|
+peA42|Maíz, para mote sin pelar||345|5.7|78.7|1.5|0|
+peA43|Maíz, polenta cruda de||324|8.3|74|1.2|1.6|
+peA44|Maíz, tocosh crudo||192|2.6|41.3|2.2|0|
+peA45|Pan de cebada (serrano)||295|7.2|66.2|0.2|0|
+peA46|Pan de labranza||328|9.6|71.8|0.3|0|
+peA47|Pan de molde||317|6.8|69.2|2.5|2.4|
+peA48|Pan bollo o bollitos de queso de Huancavelica||310|9.5|51.7|7.3|0|
+peA49|Pan francés fortificado con hierro||277|8.4|62.9|0.2|2.4|
+peA50|Quinua, afrecho de||351|10.7|65.9|4.5|0|
+peA51|Quinua blanca, (Junín)||334|12.5|66|6.5|10|
+peA52|Quinua blanca (Puno)||355|13.3|67.1|6.1|5.9|
+peA53|Quinua cocida||89|2.8|16.3|1.3|0|
+peA54|Quinua||351|13.6|66.6|5.8|5.9|
+peA55|Quinua dulce, blanca (Junín)||361|11.1|67.4|7.7|5.9|
+peA56|Quinua dulce, blanca (Puno)||349|11.6|68.9|5.3|5.9|
+peA57|Quinua dulce, rosada (Junín)||360|12.3|67.1|7.2|5.9|
+peA58|Quinua, harina de||337|12.4|67.2|6|9.3|
+peA59|Quinua, hojuelas de||376|13.9|63.1|7.4|0|
+peA60|Quinua rosada (Puno)||356|12.5|67.6|6.4|5.9|
+peA61|Quinua, sémola de||362|19.5|53.8|10.7|5.9|
+peA62|Sorgo||309|8|72.8|4|6.3|
+peA63|Trigo, harina fortificada con hierro de||362|10.5|76.3|2|2.7|
+peA64|Trigo, llunka de||312|9.1|71.8|1|0|
+peA65|Trigo, harina tostada de (machica)||330|7.9|79.9|1.2|2.7|
+peA66|Trigo, mote de (sancochado)||154|2.5|37|0.6|0|
+peA67|Trigo para mote pelado cocido||63|1.9|14.7|0.1|0|
+peA68|Trigo para mote pelado crudo||325|9.8|74.6|0.9|0|
+peA69|Trigo, pelado||330|8.4|76.1|1.4|0|
+peA70|Trigo resbalado cocido||83|2.8|18.6|0.3|0|
+peA71|Trigo resbalado crudo||327|11.4|71.8|1.8|0|
+peA72|Trigo, sémola de||319|7.8|78.4|1.1|3.9|
+peA73|Trigo||289|10.3|74.7|1.9|12.2|
+peA74|Barra de cereales (avena y arrocillo) con maní y pasas||391|5.8|74.9|9.4|4|
+peA75|Barra de cereales con sabor a chocolate y chocochips||386|4.9|78.6|8.5|6.2|
+peA76|Barra de cereales (avena, arroz) con aguaymanto||371|5.3|77.6|7.3|6.6|
+peA77|Barradecereales(maíz, trigo,arroz) saboramielconleche,vitaminasyminerales||397|4.4|79|8.5|3.4|
+peA78|Bollito de maíz de Huánuco||426|9.6|57.5|17.5|0|
+peA79|Bollito de yema de Huánuco||384|9.9|57.5|12.6|0|
+peA80|Cañihua, harina de||327|15.2|63|8.3|14.9|
+peA81|Cañihua, variedad roja||381|15.4|62.7|7.5|0|
+peA82|Cañihua, variedad blanca||382|15.4|62.5|7.7|0|
+peA83|Galleta de soda (San Jorge)||440|9.3|70.8|13.3|0|
+peA84|Galleta de vainilla (Field)||462|7.3|73.1|15.6|0|
+peA85|Galleta dulce con avena y base sabor a chocolate (con fibra)||461|6.7|69|19.8|4.9|
+peA86|Galleta dulce con avena y base sabor a frutos rojos||465|6.7|68|20.8|5.1|
+peA87|Galleta dulce con avena y granola (con fibra)||444|8|70.2|16.9|5|
+peA88|Galleta dulce con avena, manzana y canela (con fibra)||426|7.2|73.6|14.3|6.2|
+peA89|Galleta dulce con avena y uvas pasas (con fibra)||433|7.2|73|14.9|5.4|
+peA90|Galleta dulce con relleno (Casino)||499|4.7|70.5|22|0|
+peA91|Galleta dulce con relleno “chocolate” (Coronita)||492|5.7|69.8|21.1|0|
+peA92|Galletas nutritivas de maca||443|7|72.2|16.1|4.6|
+peA93|Hiwicto marfil oscuro||368|9|76.8|2|0|
+peA94|Hiwicto negro||365|9|74.6|2.7|0|
+peA95|Kara ceniza o kala||367|11.6|73.6|2.3|0|
+peA96|Kara color pajizo||366|7.2|76.9|2.5|0|
+peA97|Kiwicha, harina de||352|12.2|66.4|7.9|8.4|
+peA98|Kiwicha pop de Huánuco||370|13.1|66.5|8.9|7.1|
+peA99|Kiwicha, precocida, hojuela de||400|13.4|68|8.1|0|
+peA100|Kiwicha, precocida, hojuela de (orgánica)||352|11.9|67.7|7.6|8.7|
+peA101|Llipta sara, variedad de maíz||370|7.4|75.9|4.2|0|
+peA102|Maíz blanco, harina||343|5.5|76.6|5|5.6|
+peA103|Maíz blanco precocido, harina de (chochoca)||328|6.8|74.8|5.2|8.9|
+peA104|Maíz morado, harina de (api)||318|8.5|74.3|4.2|9.8|
+peA105|Pan árabe||290|10.3|56.7|3.5|2.4|
+peA106|Pan cachanga||445|7.7|47.4|26.1|0|
+peA107|Pan campesino de Lima||276|10|46|5.7|0|
+peA108|Pan ciabatta||265|9.2|55|2|2.5|
+peA109|Pan chapla||321|9.3|63.2|3.5|0|
+peA110|Pan chuta||387|9.5|62.3|11.1|0|
+peA111|Pan cortadillo de Cajamarca||361|6.9|67.2|7.1|0|
+peA112|Pan cuay de trigo de Carhuaz||358|10|53.4|11.6|0|
+peA113|Pan cuay de trigo de Huaraz||297|7.6|48.9|10.1|5.1|
+peA114|Pan de calabaza de Huancavelica||274|11.5|48.4|3.9|0|
+peA115|Pan de chicharrón de Chiclayo||338|9.9|54.3|9|0|
+peA116|Pan de girasol de Lima||267|10.7|38.7|7.7|0|
+peA117|Pan de hamburguesa de Iquitos||316|10.8|57.7|4.7|0|
+peA118|Pan de huevo||336|9.3|59.4|6.9|0|
+peA119|Pan de maíz||319|7.7|56.7|8.7|4.1|
+peA120|Pan de maíz de Carhuaz||323|9.2|53.5|8|0|
+peA121|Pan de maíz de Huaraz||359|8|53|15.2|5.5|
+peA122|Pan de quinua de Lima||241|9.5|47|1.7|0|
+peA123|Pan de trigo artesanal de Carhuaz||286|8.8|52.4|4.6|0|
+peA124|Pan de yema||321|9.4|55.4|8.1|2.9|
+peA125|Pan de yema de Cajamarca||365|9.2|52.9|12.9|0|
+peA126|Pan dulce de Lima||290|11.9|49.5|5|0|
+peA127|Pan huaro||338|9.9|62.2|5.5|0|
+peA128|Pan Huascarán de Lima||265|9.4|46.3|4.8|0|
+peA129|Pan integral||339|9.1|55.5|9|0|
+peA130|Pan marraqueta de Chiclayo||321|6.4|68.9|2.2|0|
+peA131|Pan mestizo de Huánuco||399|9.6|54.8|15.7|0|
+peA132|Pan mishtishongo de Huánuco||410|9.1|48.5|20|0|
+peA133|Pan mollete de Chiclayo||284|10.2|52.3|3.8|0|
+peA134|Pan mollete, chico||364|9.6|47|16.3|2.3|
+peA135|Pan torta de Cajamarca||355|9.4|61.5|8|0|
+peA136|Pan 3 granos (quinua, cañihua y kiwicha) de Lima||219|8.6|40.5|2.5|0|
+peA137|Pan vico||343|9.3|56.1|9.1|0|
+peA138|Pan vico de Iquitos||333|11.6|62.4|4.1|0|
+peA139|Pasta con huevo sin fortificar, cruda||375|14.2|71.3|4.4|3.3|
+peA140|Pasta con huevo fortificada, cruda||375|14.2|71.3|4.4|3.3|
+peA141|Pasta fortificada, cruda||360|13|74.7|1.5|3.2|
+peA142|Pasta sin fortificar, cruda||360|13|74.7|1.5|3.2|
+peA143|Quinua, variedad real||331|14.2|65.9|5.1|9.1|
+peA144|Quinua, variedad Ayara (Puno)||276|14|62.6|6.3|21.5|
+peA145|Quinua, variedad blanca de Juli (Puno)||347|11.6|70.6|4.8|6.9|
+peA146|Quinua, variedad CICA-18 (Puno)||345|14.4|66.4|5.7|7.6|
+peA147|Quinua, variedad CICA-127 (Puno)||360|15.8|67.1|5.2|5.1|
+peA148|Quinua, variedad Cuchiwilla (Puno)||317|15.2|64.3|5.2|12.2|
+peA149|Quinua, variedad Choclito (Puno)||342|13.4|67.1|5.2|7.2|
+peA150|Quinua, variedad Chullpi- roja (Puno)||330|13.7|66.9|5.5|10.9|
+peA151|Quinua, variedad Misa Jiura (Puno)||349|12.3|68.6|5.4|6.4|
+peA152|Quinua, variedad Pasankalla-roja (Puno)||355|12.7|68.5|6.2|6.9|
+peA153|Quinua, variedad Q’ OITU-negra (Puno)||308|11.6|68.2|4.9|14.3|
+peA154|Quinua, variedad Wariponcho (Puno)||347|12.6|67.9|5.5|6.7|
+peA155|Quinua, variedad Witulla (Puno)||350|13.7|67.8|5.9|7.7|
+peA156|Rosquita de almidón de Iquitos||469|1.8|74.2|18.3|0|
+peA157|Siete harinas (trigo, habas, arvejas, kiwicha, cañihua, cebada, quinua)||347|8.8|84.8|3.2|14.1|
+peA158|Trigo, hojuela de (chaque)||322|10|70.2|2.5|0|
+peA159|Trigo sin tostar (chaquepa)||338|7|77.9|2.2|0|
+peA160|Trigo tostado (chaquepa)||369|7.6|84.9|2.5|0|
+peB1|Acelga, hojas de (sin tallo)||8|2.1|3.2|0.1|2.4|
+peB2|Acelga, tallos de||9|0.7|2.8|0.3|1.6|
+peB3|Ají amarillo fresco||39|0.9|8.8|0.7|0|
+peB4|Ají amarillo molido fresco sin sal||52|1.9|9.2|1.7|0|
+peB5|Ají amarillo seco||199|7.3|64.8|6.3|28.7|
+peB7|Ají colorado no picante (molido con sal)||43|1.9|9.2|1.3|1.5|
+peB8|Ají colorado molido||37|2.1|8|1|1.5|
+peB9|Ají de mesa||40|1.8|7.2|1.2|0|
+peB10|Ají de vaina||58|2.6|11.9|1.1|0|
+peB11|Ají dulce||17|0.9|7.1|0.5|4|
+peB12|Ají verde||57|2.5|12.4|0.8|0|
+peB13|Ajo sin cáscara||121|5.6|30.4|0.8|2.1|
+peB14|Albahaca sin tallo||29|2.9|7.3|1.2|3.9|
+peB15|Alcachofa||24|2.2|18.9|0.2|14|
+peB16|Alfalfa brotes tiernos||20|4|3.8|0.7|2.5|
+peB17|Apio, tallo sin hojas||8|1|3.8|0.2|2.8|
+peB18|Berenjena||12|1|5.9|0.1|3.6|
+peB19|Berenjena Costeña o tomate de árbol||41|1.3|9.8|0.3|0|
+peB20|Berro||31|3.4|5|0.8|0.5|
+peB21|Brocoli||32|3.9|4|1.3|0.7|
+peB22|Caigua||15|0.5|3.3|0.2|0|
+peB23|Caigua serrana||19|1.5|4.1|0.1|0|
+peB24|Calabaza china||13|0.7|5.8|0.1|2.9|
+peB25|Calabaza italiana||15|0.5|4.9|0.3|1.7|
+peB26|Cebolla blanca||24|0.9|7.4|0.1|1.4|
+peB27|Cebolla chilena||19|0.8|5.9|0.1|1.4|
+peB28|Cebollita china||36|2.3|7.5|0.4|0|
+peB29|Cebolla de cabeza||40|1.4|11.3|0.2|1.4|
+peB30|Cebolla de cola||26|0.9|7.8|0.1|1.4|
+peB31|Col blanca||19|1|4.2|1.1|1.9|
+peB32|Col crespa o repollo, sin cogollo||15|1.5|4.9|0.3|2.3|
+peB33|Col china sin tallo||22|1.8|5.3|0.3|1|
+peB34|Col de “Bruselas”||45|4.6|12.3|0.4|3.8|
+peB35|Col, hojas de||32|2.7|7.6|0.6|2|
+peB36|Col negra||14|1.7|5.5|0.4|3.6|
+peB37|Col silvestre||54|2.5|12.1|0.6|0|
+peB38|Coliflor sin tallo y sin hojas||17|2.2|4.4|0.6|2.5|
+peB39|Culantro sin tallo||34|3.3|7|1.3|2.8|
+peB40|Chiclayo, calabaza||16|0.6|5.6|0.1|1.7|
+peB41|Chonta||49|3.4|9.7|0.7|0|
+peB42|Escarola||7|1.2|3.8|0.2|3.1|
+peB43|Esparragos||15|2.2|3.8|0.3|1.7|
+peB44|Espinaca blanca||24|1.9|6.3|0.6|2.2|
+peB45|Espinaca negra sin tronco||24|2.8|4.9|0.9|2.2|
+peB46|Frejolito chino germinado||9|1.4|1.8|0.1|0.3|
+peB47|Hierbabuena||41|3.1|7|1|0|
+peB48|Huacatay sin tallo||50|5|8.8|0.8|0|
+peB49|Janchoy, hojas de||27|1.6|6|0.2|0|
+peB50|Jetka, hojas de||66|7.3|9.5|1.7|0|
+peB51|Kailán, hojas de||48|3.2|9.1|0.9|0|
+peB52|Kailán, tallos de||24|1.2|5.2|0.3|0|
+peB53|Lechuga americana||7|0.6|2.4|0.1|1.2|
+peB54|Lechuga larga||12|1.5|3.9|0.2|2.1|
+peB55|Lechuga redonda||8|1.3|2.1|0.2|1.3|
+peB56|Manchay||53|0.4|14.4|0.1|0|
+peB57|Mastuerzo, hojas de||44|1.8|9.2|1.3|1.1|
+peB58|Mostaza, hojas de||21|3.5|5.2|0.6|3.1|
+peB59|Muña, seca||268|3.2|66.3|2.8|0|
+peB60|Nabo||10|0.6|3.6|0.2|1.8|
+peB61|Nabo, hojas de||24|2.9|7|0.4|3.2|
+peB62|Orégano fresco||48|1.6|11.3|0.5|0|
+peB63|Pacchoy, hojas de||25|1.3|6.3|0.3|1|
+peB64|Pacchoy, tallos de||18|0.4|5.4|0.2|1|
+peB65|Paico||41|5|9.2|1.1|3.8|
+peB66|Pajuro||120|2.1|31.5|0.3|0|
+peB67|Pepinillo sin cáscara||9|0.5|2.6|0.1|0.7|
+peB68|Perejil sin tallo||41|4.8|9.9|0.7|3.3|
+peB69|Pimiento rojo||27|1.2|4.6|1.3|0.9|
+peB70|Pirca||42|4|7.6|0.6|0|
+peB71|Poro sin hojas||34|2.7|7.6|0.8|1.8|
+peB72|Quinua, hojas de||50|4.7|9.5|0.6|0|
+peB73|Rabanitos||7|0.8|2.9|0.1|1.6|
+peB74|Rabicol||22|2|4.2|0.2|0|
+peB75|Radicheta o achicoria||17|1.9|6.2|0.5|4|
+peB76|Rocoto fresco||36|1.2|8.2|0.5|0|
+peB77|Ruda||82|4.1|16.1|1.7|0|
+peB78|Siuca culantro||28|1.9|8.1|0.5|2.8|
+peB79|Tomate||15|0.8|4.3|0.2|1.2|
+peB80|Tomate italiano||12|0.8|3.6|0.2|1.2|
+peB81|Tomate, con carne salsa de||106|2.7|11|5.7|0|
+peB82|Tomate, salsa de||18|1.5|3.9|0.7|1.5|
+peB83|Tomate, salsa concentrada de||75|2.7|16.8|1|0|
+peB84|Vainitas||25|2.4|8.1|0.3|3.4|
+peB85|Zanahoria||19|1|7.6|0.3|4.1|
+peB86|Zanahoria, harina de||293|7.3|67.7|1.5|0|
+peB87|Zapallo italiano||14|0.9|2.9|0.2|0|
+peB88|Zapallo loche||58|2.6|16.2|0.2|2.3|
+peB89|Zapallo macre||26|0.7|6.4|0.2|0|
+peB90|Ají charapita||78|3.9|17.4|0.8|0|
+peB91|Ají cerezo||64|4.2|14.1|0.5|0|
+peB92|Ají colorado seco||328|9.5|78.8|2.8|0|
+peB93|Ají uña de pava||57|3|12.5|0.7|0|
+peB94|Ajos variedad Barranquino||115|6.2|32.6|0.3|5.4|
+peB95|Ajos variedad Napuri||115|7.7|31.8|0.3|5.4|
+peB96|Ajos variedad Napuri fresco, molido en aceite sin sal||203|5.1|33.2|9.1|1.3|
+peB97|Ajos variedad Napuri fresco, molido en aceite con sal||185|4.8|37.2|5.2|0.8|
+peB98|Ajos variedad Napuri fresco, molido en agua sin sal||77|4.9|20.9|0.2|3.1|
+peB99|Ajos variedad Napuri fresco, molido en agua con sal||84|5|21.6|0.3|2|
+peB100|Alcaparras||31|2.3|5.8|0.6|0|
+peB101|Cebolla variedad americana||22|1.4|6.9|0.4|2.5|
+peB102|Cebolla variedad perilla||28|1.4|8.5|0.4|2.5|
+peB103|Chijchipa||45|3.3|9.3|0.4|0|
+peB104|Chullcos, ajos silvestres||92|1.8|23.5|0.5|0|
+peB105|Col china con hoja y tallo||15|1.4|2|1.1|1.2|
+peB106|Coliflor con tallo y sin hojas||20|2.1|4.7|0.6|1.8|
+peB107|Culantro, con hojas y tallo||15|3.5|5.9|0.2|4.7|
+peB108|Espinaca, hojas sin tallo||30|4.8|4.7|1.4|2.8|
+peB110|Hinojo, tallo, fresco, crudo||19|1.9|3.6|0.2|0|
+peB111|Kión sin cáscara||49|0.1|13.7|0.4|2|
+peB112|Lechuga de seda||10|1.3|2.3|0.1|0.6|
+peB113|Llampun Cjana “Cjana-cjana”||254|29.5|36.8|6|0|
+peB114|Pacchoy con hojas y tallo||5|1|1.8|0.3|1.7|
+peB116|Pimiento verde||31|1.3|7.5|0.2|0|
+peB117|Rocoto molido con cáscara en agua sin sal||17|0.2|5.5|0.1|1.4|
+peB119|Tomate de palito||44|1.6|10.8|0.2|0|
+peB120|Tomate redondo, con cáscara||18|0.7|4.7|0.3|0.7|
+peB122|Zapallito||57|1.9|14.3|0.1|0|
+peB123|Zapallo avinca||29|0.9|7.3|0.1|0|
+peB124|Zapallo criollo||28|0.6|7.6|0.2|0.5|
+peB125|Zapallo ombligo||21|0.9|4.8|0.2|0|
+peC1|Abridores||57|0.8|16.4|0.1|1.5|
+peC2|Aceituna de botija||298|0.8|7.3|32.1|0|
+peC3|Aceitunas negras preparadas||292|2.2|30.3|22.4|3.2|
+peC4|Airampo||51|1.8|11.2|0.5|0|
+peC5|Aguaje||283|2.3|18.1|25.1|0|
+peC6|Anona||45|1.1|12.9|0.4|2.4|
+peC7|Durazno-Melocotón||43|0.8|12.4|0.2|1.6|
+peC8|Caimito||49|1.8|13.6|0.5|2.8|
+peC9|Camu-camu||24|0.5|5.9|0.1|0|
+peC10|Capulí||63|0.7|15.9|0.4|0|
+peC11|Chambiro||118|1.5|14.5|7.3|0|
+peC12|Chirimoya||72|1.9|21.6|0.3|4|
+peC13|Ciruela||82|1|21.5|0.2|0|
+peC14|Coco||286|3.4|10.8|28.1|0|
+peC15|Coco, agua de||10|0.7|3.1|0.1|1.1|
+peC16|Cocona||42|0.9|9.2|0.7|0|
+peC17|Dátiles||195|1.4|59.8|0.5|8|
+peC18|Fresa||34|0.7|8.9|0.8|2|
+peC19|Granada||66|0.5|18.3|0.1|0.6|
+peC20|Granadilla||51|2.5|11.4|2.7|5.8|
+peC21|Granadilla, jugo enlatado de||62|1.1|16.1|0|0|
+peC22|Guanábana||44|0.9|14.3|0.2|3.3|
+peC23|Guayaba||37|0.5|14.9|0.1|5.4|
+peC24|Guayaba amarilla con cáscara||13|1.2|9.7|0.3|8|
+peC25|Guayaba rosada||37|0.5|14.7|0.2|5.4|
+peC26|Guayaba verde||36|0.5|14.7|0.1|5.4|
+peC27|Higo negro||65|0.9|19.9|0.1|2.9|
+peC28|Higo seco||146|3.6|46.6|0.2|9.8|
+peC29|Huito||55|1.2|14|0.1|0|
+peC30|Humarí / Umari, sin pepa y sin cáscara||163|1.6|27.4|8.1|2.4|
+peC31|Kaki||64|0.5|20.8|0.1|3.6|
+peC32|Kumuvi||101|0.7|25.9|0.6|0|
+peC33|Lima||13|0.6|5.9|0.4|2.8|
+peC34|Limón, jugo de||28|0.5|9.7|0.2|0.4|
+peC35|Lúcuma||97|2.1|34.9|0.2|10.2|
+peC36|Lúcuma, harina de||329|4|82|2.4|0|
+peC37|Macambo, pulpa y semilla||177|6.7|21.5|9.2|0|
+peC38|Macambo, pulpa de||44|2.1|8.3|0.8|0|
+peC39|Mamey maduro||27|0.5|9.7|0.1|3|
+peC40|Mandarina||29|0.6|8.6|0.3|1.8|
+peC41|Mango||54|0.4|15.9|0.2|1.8|
+peC42|Manzana nacional||50|0.3|14.6|0.1|1.3|
+peC43|Maracuyá, jugo puro de||61|0.9|16.1|0.1|0.2|
+peC44|Marañón||35|0.8|10.5|0.5|2.7|
+peC45|Melón||21|0.5|5.8|0.1|0.8|
+peC46|Melón enano||20|0.6|4.4|0.2|0|
+peC47|Membrillo||36|0.3|11.5|0.1|1.9|
+peC48|Naranja||31|0.6|10.1|0.2|2.4|
+peC49|Naranja agria, jugo de||32|0.5|8.2|0.2|0.2|
+peC50|Naranja de Guayaquil||31|0.5|10.2|0.2|2.4|
+peC51|Naranja de Huando||36|1.2|10.9|0.2|2.4|
+peC52|Níspero||41|0.3|12.7|0|1.7|
+peC53|Nuzive||138|2.7|17.7|7.8|0|
+peC54|Pacae o Guaba||56|0.6|14.8|0.1|0|
+peC55|Palta||130|1.7|5.6|12.5|0|
+peC56|Pan de árbol con semilla||117|4.5|29|1.8|4.9|
+peC57|Pan de árbol sin semilla||30|1.6|10.5|0.5|4.9|
+peC58|Pan-Meo||78|1.3|19.9|0.2|0|
+peC59|Papaya||25|0.4|8.2|0.1|1.8|
+peC60|Pasa sin pepa||228|2.4|63.8|0.4|3.7|
+peC61|Pepino dulce||26|0.3|7|0|0|
+peC62|Pera chilena||38|0.3|13.2|0.1|3.1|
+peC63|Pera de agua||42|0.4|13|0.6|3.1|
+peC64|Pera nacional||55|0.4|14.5|0.2|0|
+peC65|Pera perilla||58|0.6|14.4|0.5|0|
+peC66|Pero||50|0.4|13.3|0.7|1.3|
+peC67|Pijuayo||184|2.8|41|3.2|0|
+peC68|Pijuayo sancochado, sin cáscara y sin pepas||120|2.1|41|4|19|
+peC69|Piña||33|0.4|9.8|0.2|1.4|
+peC70|Plátano de isla||75|1.2|21.6|0.1|2.2|
+peC71|Plátano de seda||74|1.5|21|0.3|2.6|
+peC72|Plátano guineo||111|1.4|31.7|0.2|2.6|
+peC73|Plátano manzano||80|1.1|23.4|0.2|2.6|
+peC74|Plátano, harina de||302|4|79.3|0.4|0|
+peC75|Plátano maduro||103|1.2|29.6|0.2|2.6|
+peC76|Plátano morado||97|1|28.1|0.2|2.6|
+peC77|Plátano seco (orejón)||232|3.7|68.2|1.2|9.9|
+peC78|Plátano verde||144|1|40.9|0.2|2.3|
+peC79|Plátano verde asado||243|1.5|68|0.2|2.3|
+peC80|Plátano verde sancochado||129|0.7|36.8|0.3|2.3|
+peC81|Pomarosa||33|0.5|7.9|0.4|0|
+peC82|Purunkari||151|2.7|36.3|1.4|0|
+peC83|Sandia||23|0.7|5.9|0.1|0.4|
+peC84|Shiwawaco (semilla)||249|6.6|45.5|7.5|0|
+peC85|Tamarindo||221|2.8|62.5|0.6|5.1|
+peC86|Mango ciruelo (taperibá)||56|0.6|14.2|0.3|0|
+peC87|Toronja||33|0.6|8.8|0.4|1.1|
+peC88|Tumbo costeño||22|0.4|5.8|0|0|
+peC89|Tumbo serrano sin cáscara||37|2.1|12.1|0.4|4.8|
+peC90|Tuna||46|0.8|15.4|0|3.3|
+peC91|Tuna roja||36|1.3|12.1|0.2|3.8|
+peC92|Ungurauy||307|2.8|33.6|21.1|0|
+peC93|Uva blanca||40|0.3|11.3|0.2|0.9|
+peC94|Uva borgoña||79|0.9|21.3|0.3|0.9|
+peC95|Uva italia||63|0.4|17.7|0.1|0.9|
+peC96|Uva negra||63|0.2|18.1|0.1|0.9|
+peC97|Uva quebranta||66|0.5|17.7|0.1|0|
+peC98|Uvilla||64|0.3|16.7|0.3|0|
+peC99|Zapote||73|0.9|18.8|0.3|0|
+peC100|Aguaymanto||51|1.9|17.3|0|4.9|
+peC101|Blanquillo||47|1|13.3|0.3|1.8|
+peC102|Carambola||23|1|6.5|0.5|2|
+peC103|Carambola, refresco cocido de||6|0.2|0.9|0.3|0|
+peC104|Carambola, refresco natural de||5|0.2|0.6|0.3|0|
+peC105|Coco rallado||596|7.4|19.5|66.8|16.2|
+peC106|Cocona, jugo natural de||0|0|0.8|0|0.7|
+peC107|Durazno, néctar envasado||6|0|3.1|0|1.7|
+peC108|Granadilla, jugo natural||25|1.1|7.3|0.2|1.9|
+peC109|Guindón||215|2.2|63.9|0.4|7.1|
+peC110|Kiwi, sin cáscara||39|2.9|10.6|0.3|3.2|
+peC111|Limón dulce, sin cáscara||20|1.4|7.1|0.4|2.3|
+peC112|Limón, néctar envasado||57|0|14.2|0|0.1|
+peC113|Mango, néctar envasado||44|0|12.5|0|1.5|
+peC114|Manzana chilena verde con cáscara||38|0.2|11.4|0.3|1.8|
+peC115|Manzana delicia “helada” con cáscara||47|0.2|16|0.1|3.4|
+peC116|Manzana delicia roja con cáscara||52|0.3|16.5|0.1|2.6|
+peC117|Manzana israel con cáscara||40|0.4|12.9|0.1|2.4|
+peC118|Manzana, jugo natural, envasado||43|0|11|0|0.3|
+peC119|Manzana, néctar envasado||38|0|9.5|0|0.1|
+peC120|Manzana pero con cáscara (para agua)||31|0.3|13.8|0.1|5.5|
+peC121|Manzana santa rosa (golden) con cáscara||53|0.2|17.3|0.1|2.8|
+peC122|Manzana winter con cáscara||44|0.3|15|0.1|3.1|
+peC123|Maracuyá, jugo natural, envasado||35|0|10|0|1.4|
+peC124|Maracuyá, néctar envasado||9|0|2.3|0|0.2|
+peC125|Naranja, bebida envasada||56|0|14.7|0|0.7|
+peC126|Naranja, jugo natural, envasado||16|0|5|0|0.9|
+peC127|Naranja, néctar envasado||43|0|12.3|0|1.6|
+peC128|Naranja tangelo||24|1|7.4|0.2|2.2|
+peC129|Naranja tangelo, jugo natural||16|0.7|5.9|0.2|2.4|
+peC130|Naranjilla||28|0.7|6.8|0.1|0|
+peC131|Palta “fuerte”||104|1.9|17.1|8.9|10.6|
+peC132|Papaya arequipeña||17|1|3.7|0.3|0.5|
+peC133|Pera, néctar envasado||46|0|11.5|0|0|
+peC134|Piña, bebida envasada||29|0|8.3|0|1.1|
+peC135|Plátano “bellaco”||102|1.3|29.5|0.1|2.6|
+peC136|Plátano “moquicho”||100|1.2|29.7|0.1|3.2|
+peC137|Plátano palillo||105|0.9|31|0.3|3.2|
+peC138|Plátano palillo maduro, harina de||293|4.1|81.6|1.1|6.4|
+peC139|Plátano palillo verde, harina de||295|3.3|83.2|0.2|4.9|
+peC140|Sancayo||17|0.8|4|0.6|1.3|
+peC141|Warr’a||102|1.5|26.4|0.2|0|
+peC142|Yak’u||116|1.8|25.3|2.2|0|
+peD1|Aceite compuesto (vegetal 70% pescado 30%)||884|0|0|100|0|
+peD2|Aceite de pescado, hidrogenado||884|0|0|100|0|
+peD3|Aceite vegetal de algodón||884|0|0|100|0|
+peD4|Aceite vegetal de girasol||884|0|0|100|0|
+peD5|Aceite vegetal de maíz||884|0|0|100|0|
+peD6|Aceite vegetal de maní||884|0|0|100|0|
+peD7|Aceite vegetal de olivo||884|0|0|100|0|
+peD8|Aceite vegetal de palma||884|0|0|100|0|
+peD9|Aceite vegetal de soya||884|0|0|100|0|
+peD10|Almendra||552|23.4|14.3|54.1|9.9|
+peD11|Avellana||497|12.6|28.4|52.9|25.7|
+peD12|Cacao, semillas secas||570|12|34.7|46.3|0|
+peD13|Castaña peruana (nuez de Brasil)||646|15.4|8.4|69|4.7|
+peD14|Maní crudo, pelado con película||559|24.1|17.7|48.2|8.5|
+peD15|Maní sancochado||374|15.9|21.9|27.5|8.8|
+peD16|Maní tostado, sin película||590|27.1|16.9|51|8|
+peD17|Manteca de cerdo||879|0|0|99.4|0|
+peD18|Manteca vegetal||880|0|0|99.5|0|
+peD19|Mantequilla||729|2|0|82|0|
+peD20|Mantequilla con sal||717|0.9|0.1|81.1|0|
+peD21|Margarina vegetal con sal||720|0.6|0.3|81|0|
+peD22|Nuez||653|16.9|8.3|69.1|4.5|
+peD23|Cashú||572|19.5|24.4|51.1|5.7|
+peD24|Chía, semilla de||360|23.4|31.8|32.5|30.1|
+peD26|Margarina, Astra de La Danesa 60% grasa vegetal||506|0|0|57.2|0|
+peD27|Margarina, Dorina Batida al 70% de grasa||597|0|0|67.6|0|
+peD28|Margarina, Dorina Clásica al 70% de grasa||578|0|0|65.4|0|
+peD29|Margarina, Dorina Light al 50% de grasa||409|0|0|46.2|0|
+peD30|Margarina, La Danesa 70% de grasa vegetal||590|0|0|66.8|0|
+peD31|Margarina, La Preferida 70% grasa||598|0|0|67.6|0|
+peD32|Margarina, Manty 40% de grasa vegetal||325|0|0|36.8|0|
+peD33|Margarina, Sello de Oro||607|0|0|68.6|0|
+peD34|Margarina, Swis Light||407|0|0|46.1|0|
+peD35|Margarina, Swis 60% de grasa||479|0|0|54.1|0|
+peD36|Ñuña||383|20.2|58.8|13.1|8.8|
+peD37|Pecana||670|9.1|11.7|73.8|6.5|
+peD38|Sacha Inchi tostado||572|30.2|9.9|54.4|7.1|
+peD39|Semilla de ajonjolí||525|17.7|23.5|49.7|11.8|
+peD40|Semilla de ajonjoli negro||499|18.9|18.9|51.3|17.9|
+peD41|Semilla de girasol||585|23.8|11.8|58.6|8.8|
+peE1|Almeja blanca||71|14.4|0|1.1|0|
+peE2|Aska (crustáceo), al estado natural||462|56.6|11.1|19.4|0|
+peE3|Aska, sometido a cocción (crustáceo)||467|56|10.9|20.3|0|
+peE4|Barquillos||89|18.5|1.3|0.5|0|
+peE5|Camaroncito seco (chino)||247|52.3|1.6|1.9|0|
+peE6|Camarones frescos||88|17.8|2.6|0.2|0|
+peE7|Cangrejo||94|19.8|1.1|0.6|0|
+peE8|Cangrejo cocido||97|14.8|1.9|2.9|0|
+peE9|Caracol||87|16.9|1.9|0.8|0|
+peE10|Chanque, loco o tolina||104|21.9|1.8|0.3|0|
+peE11|Choros||91|13|3.7|2.3|0|
+peE12|Concha de abanico||92|15.9|1.9|1.8|0|
+peE13|Erizo||147|16.3|1.4|7.9|0|
+peE14|Langostino blanco||69|14.5|0|0.8|0|
+peE15|Lapas||86|18.5|0.9|0.4|0|
+peE16|Machas||130|23.2|4.7|1.3|0|
+peE17|Pescado acarabuazú, salado deshidratado||292|47.5|0|9.9|0|
+peE18|Pescado anchoveta||156|19.1|0|8.2|0|
+peE19|Pescado atún, en conserva||181|22.9|0|9.9|0|
+peE20|Pescado atún, enlatado en agua||116|25.5|0|0.8|0|
+peE21|Pescado atún, enlatado en aceite||186|26.5|0|8.1|0|
+peE22|Pescado atún, fresco||141|23.3|0|4.6|0|
+peE23|Pescado ayanque o cachema||88|19.6|0|0.5|0|
+peE24|Pescado bacalao fresco||82|17.8|0|0.7|0|
+peE25|Pescado bacalao seco salado||290|62.8|0|2.4|0|
+peE26|Pescado bagre||80|15.2|0|1.7|0|
+peE27|Pescado bonito||138|23.4|0|4.2|0|
+peE28|Pescado bonito, huevera de||101|17.2|0|3|0|
+peE29|Pescado bonito, músculo claro||113|23.8|0|1.3|0|
+peE30|Pescado bonito, músculo oscuro||140|21.1|0|5.5|0|
+peE31|Pescado bonito, pulpa asada||136|24|0|3.7|0|
+peE32|Pescado bonito, seco salado||184|32.3|0|5.1|0|
+peE33|Pescado boquichico, salado deshidratado||287|47.9|0|9.1|0|
+peE34|Pescado caballa, en conserva||225|24.8|0|14|0|
+peE35|Pescado caballa, fresco||127|19.5|0|4.9|0|
+peE36|Pescado caballa, salado||152|25.2|0|4.9|0|
+peE37|Pescado cabinza||96|19.1|0|1.6|0|
+peE38|Pescado cabrilla||96|18.6|0|1.8|0|
+peE39|Pescado carachama||64|14.2|0|0.4|0|
+peE40|Pescado cazón||98|21.8|0|0.5|0|
+peE41|Pescado chita||88|19.8|0|0.4|0|
+peE42|Pescado chita, huevera de||62|12.3|0|1|0|
+peE43|Pescado chita, pulpa asada||99|21|0|1|0|
+peE44|Pescado coco||99|17.4|0|2.7|0|
+peE45|Pescado cojinova||103|20.7|0|1.6|0|
+peE46|Pescado congrio||73|15.7|0|0.7|0|
+peE47|Pescado corvina||124|19.5|0|4.5|0|
+peE48|Pescado fuasaco, con espinas||72|16.3|0|0.3|0|
+peE49|Pescado jurel, en conserva||127|23.2|0|3.8|0|
+peE50|Pescado jurel, fresco||120|19.7|0|4|0|
+peE51|Pescado lenguado||91|18.8|0|1.2|0|
+peE52|Pescado lisa||119|20.8|0|3.3|0|
+peE53|Pescado lorna, fresco||96|18.5|0|1.9|0|
+peE54|Pescado lorna, pulpa seca salada||150|30.9|0|2|0|
+peE55|Pescado machete||136|20.5|0|5.4|0|
+peE56|Pescado maparate, con espinas||73|15.1|0|0.9|0|
+peE57|Pescado merluza, fresco||72|15.8|0|0.5|0|
+peE58|Pescado merluza, seco||363|73.8|0|5.3|0|
+peE59|Pescado mero, fresco||110|20.8|0|2.3|0|
+peE60|Pescado paiche, seco||247|38.2|0|9.3|0|
+peE61|Pescado pampanito||106|19.2|0|2.7|0|
+peE62|Pescado paña, salado deshidratado||288|54.3|0|6.2|0|
+peE63|Pescado pejerrey||105|19.6|0|2.4|0|
+peE64|Pescado pejesapo||101|22.1|0|0.7|0|
+peE65|Pescado pejesapo, pulpa asada||87|19.5|0|0.4|0|
+peE66|Pescado pejesapo, pulpa sancochada||83|18.7|0|0.3|0|
+peE67|Pescado perico||91|20.5|0|0.4|0|
+peE68|Pescado pintadilla||85|18.8|0|0.5|0|
+peE69|Pescado ractacara, con espinas||87|15.4|0|2.3|0|
+peE70|Pescado raya, pulpa asada||136|31.1|0|0.4|0|
+peE71|Pescado róbalo||95|21.3|0|0.5|0|
+peE72|Pescado sardina, con aceite||267|21.7|0|20|0|
+peE73|Pescado sardina, con tomate||151|22.2|0|6.9|0|
+peE74|Pescado sardina, en grated (en conserva)||171|22.4|0|9|0|
+peE75|Pescado sardina, filete (en conserva)||202|25.8|0|11|0|
+peE76|Pescado sardina, fresco||146|20.2|0|6.6|0|
+peE77|Pescado tilapia, cruda||96|20.1|0|1.7|0|
+peE78|Pescado toyo, fresco||89|19.5|0|0.6|0|
+peE79|Pescado toyo, seco salado||186|38.6|0|2.3|0|
+peE80|Pescado tramboyo||85|19.2|0|0.3|0|
+peE81|Pescado trucha rosada||110|20.9|0|2.3|0|
+peE82|Pescado trucha, en conserva||167|21.5|0|9|0|
+peE83|Pescado trucha, fresca||111|19.5|0|3.1|0|
+peE84|Pescado yahuarachi, con espinas||86|15.5|0|2.2|0|
+peE85|Pescado yuliya, con espinas||85|16.9|0|1.4|0|
+peE86|Pescado zúngaro, salado deshidratado||286|47.3|0|9.3|0|
+peE87|Pique||78|15.9|0|1.1|0|
+peE88|Pota||91|16|3.1|1.1|0|
+peE89|Pota, concentrado proteico de||396|91.8|0.5|0.3|0|
+peE90|Pulpo||80|13.6|2.2|1.4|0|
+peF1|Ballena, carne pulpa de||90|18.6|0|1.2|0|
+peF2|Carnero, cabeza sancochada de||111|14.2|0|5.6|0|
+peF3|Carnero, corazón de||115|15.9|1.4|4.6|0|
+peF4|Carnero, hígado de||131|19.9|2.6|4|0|
+peF5|Carnero, panza de (mondongo)||72|15.7|0|0.6|0|
+peF6|Carnero, patas sancochadas de||108|20.9|0|2.1|0|
+peF7|Carnero, pulmón de (bofe)||77|13.4|0|2.2|0|
+peF8|Carnero, riñón||109|18|0.8|3.2|0|
+peF9|Carnero, sesos de||113|10|0|7.8|0|
+peF10|Carnero, pulpa gorda||267|16.9|0|21.6|0|
+peF11|Carnero, pulpa muy magra||136|19|0|6.1|0|
+peF12|Carnero, pulpa semigorda||253|18.2|0|19.4|0|
+peF13|Cerdo, carne sin hueso||198|14.4|0.1|15.1|0|
+peF14|Cerdo, hígado de||128|18.5|1.7|4.7|0|
+peF15|Cerdo, patas semigordas||284|20|0|22|0|
+peF16|Cerdo, pulmón de (bofe)||79|13.5|0|2.4|0|
+peF17|Cerdo, riñón de||139|13.9|0|8.8|0|
+peF18|Chivo, carne pulpa de||115|19.4|0|3.6|0|
+peF19|Conejo, carne pulpa de||136|20.1|0|5.6|0|
+peF20|Gallina, pechuga de (sin piel)||108|19.2|0|2.9|0|
+peF21|Gallina, pierna de (sin piel)||120|20.6|0|3.6|0|
+peF22|Majaz, carne pulpa de||108|21.4|1.4|1.2|0|
+peF23|Motelo, carne pulpa de||113|21.4|1.4|1.8|0|
+peF24|Pato, carne de||326|16|0|28.6|0|
+peF25|Pavo, carne de||160|20.4|0|8|0|
+peF26|Pollo, carne pulpa||119|21.4|0|3.1|0|
+peF27|Pollo, corazón de||157|15.6|1.6|9.3|0|
+peF28|Pollo, hígado de||125|18|3.4|3.9|0|
+peF29|Pollo, sangre cocida||69|16|0|0.1|0|
+peF30|Pollo, sangre cruda de||65|15|0|0.1|0|
+peF31|Rana, carne de||73|16.4|0|0.3|0|
+peF32|Tortuga charapa, carne de||79|16.4|0.1|0.9|0|
+peF33|Res, bazo de||92|18.9|0|1.2|0|
+peF34|Res, cabeza sancochada de||111|18.6|0.2|3.4|0|
+peF35|Res, carne pulpa de||105|21.3|0|1.6|0|
+peF36|Res, corazón de||103|16.6|0.1|3.5|0|
+peF37|Res, criadillas de||60|9.8|0.4|1.8|0|
+peF38|Res, hígado de||140|20|3.3|4.6|0|
+peF39|Res, lengua de||173|16.5|0.3|11.2|0|
+peF40|Res, panza de (mondongo)||104|16.9|0|3.5|0|
+peF41|Res, pata sancochada de||152|23.7|0|5.6|0|
+peF42|Res, pulmón de (bofe)||83|17.2|0|1.1|0|
+peF43|Res, riñón de||92|15.1|0.3|2.9|0|
+peF44|Res, sesos de||135|11.3|0|9.6|0|
+peF45|Res, ubre de||233|14.1|0|19.2|0|
+peF46|Carnero, carne seca sin hueso (chalona)||320|50.3|0|11.7|0|
+peF47|Chicharrón de cerdo (cocido)||602|11.3|0|61.4|0|
+peF48|Chicharrón de prensa||438|23.9|0|37.2|0|
+peF49|Chorizo||287|21|0|21.9|0|
+peF50|Jamón del país||344|24.7|0|26.4|0|
+peF51|Jamonada||344|15.7|2.8|29.5|0|
+peF52|Mortadela||256|9.8|9.4|19.7|0|
+peF53|Paté||500|10.9|1.1|49.8|0|
+peF54|Queso de chancho||242|20.1|0|17.3|0|
+peF55|Relleno||119|14.4|3.2|5|0|
+peF56|Salchicha blanca chica||449|12|2|43.2|0|
+peF57|Salchicha blanca grande||363|13.6|3.5|32.3|0|
+peF58|Hot Dog||364|11|2.1|34.3|0|
+peF59|Salchicha de “Huacho”||461|12.9|2.4|44|0|
+peF60|Tocino||493|13.5|0.8|47.9|0|
+peF61|Alpaca, carne pulpa de||109|24.1|0.3|0.5|0|
+peF62|Carnero, criadillas fritas||97|15.8|1.6|3|0|
+peF63|Carnero, panza cocida (mondongo)||92|12.3|3.7|3.1|0|
+peF64|Carnero, pierna cocida||260|24.8|0.5|17.6|0|
+peF65|Carnero, sangre cocida||122|20.4|0|4.5|0|
+peF66|Cerdo, carne magra, cruda||143|21.4|0|5.7|0|
+peF67|Cerdo, corazón de||131|15.9|2.9|6.2|0|
+peF68|Cerdo, costilla, cruda||282|16.1|0|23.6|0|
+peF69|Cerdo, churrasco c/piel||527|58.5|4.6|30.5|0|
+peF70|Cerdo, cuero||505|48.4|0|34.6|0|
+peF71|Cerdo, lengua cocida de||325|6.1|13|27.5|0|
+peF72|Cordero, pierna cruda||128|20.6|0|4.5|0|
+peF73|Codorniz, carne cocida de ||199|21.1|9.6|8.4|0|
+peF74|Cuy, carne de||96|19|0.1|1.6|0|
+peF75|Llama, carne fresca de||130|22.5|2.7|3.3|0|
+peF76|Llama, carne seca de (charqui)||279|57.7|1.1|3.6|0|
+peF77|Pate de hígado de pollo, envasado||201|13.5|6.6|13.1|0|
+peF78|Pollo, alas con piel, crudas||222|18.3|0|16|0|
+peF79|Pollo, molleja, cruda||94|17.7|0|2.1|0|
+peF80|Pollo, mollejas cocidas de||149|23.7|2.6|4.9|0|
+peF81|Pollo, pata con piel, cruda||170|16.9|3.1|10|0|
+peF82|Pollo, pechuga cocida de||213|18.9|8.8|11.3|0|
+peF83|Pollo, pechuga frita de||393|19.6|8|31.5|0|
+peF84|Pollo, pierna cocida de||193|20.2|4.4|10.5|0|
+peF85|Pollo, pierna frita de||218|20.7|5.9|12.4|0|
+peF86|Pollo, vísceras o menudencia cruda||168|17.9|2.1|9.2|0|
+peF87|Res, bazo cocido de||116|18.2|6.3|2|0|
+peF88|Res, carne frita||182|15.4|6.1|10.7|0|
+peF89|Res, carne cruda molida||152|20.1|0.7|7.7|0|
+peF90|Res, carne molida frita||196|15.6|1.8|14.1|0|
+peF91|Res, charque crudo||292|62.4|1.4|4.1|0|
+peF92|Res, cuadril, churrasco||133|22|0|5|0|
+peF93|Res (ternera), costilla cruda||95|20|0|1.7|0|
+peF94|Res, hígado frito||174|21|8|6.4|0|
+peF95|Res, lengua cocida||269|16.6|9.5|18.2|0|
+peF96|Res, panza cocida||116|19.7|0.4|4.1|0|
+peF97|Res, pata de||120|8.2|19.3|1.1|0|
+peF98|Res, sangre cocida||137|19.5|0|6.6|0|
+peF99|Res, sangre cruda||135|19.8|0|6.2|0|
+peF100|Sajino, carne pulpa de||106|21.4|1.3|1.1|0|
+peF101|Venado, carne pulpa de||110|22.9|1.4|0.8|0|
+peF102|Venado, carne seca de||160|32.4|2.4|1.4|0|
+peF103|Ziqui - zapa (hormiga)||487|36.3|18.4|28.9|0|
+peG1|Crema de leche, espesa||345|2.1|2.8|37|0|
+peG2|Crema de leche, rala||195|2.7|3.7|19.3|0|
+peG3|Leche condensada endulzada||322|7.9|53.7|9.2|0|
+peG4|Leche en polvo descremada||362|36.2|52|0.8|0|
+peG5|Leche en polvo entera||484|27|36.1|26.1|0|
+peG6|Leche evaporada descremada||79|7.1|10.5|0.9|0|
+peG7|Leche evaporada entera||133|6.3|10.9|7.7|0|
+peG8|Leche fresca c/menos de 1% grasa||43|3.5|4.7|1|0|
+peG9|Leche fresca entera (plusa)||64|3.2|5.1|3.2|0|
+peG10|Leche fresca de cabra||66|3.2|5|3.8|0|
+peG11|Leche fresca de vaca||63|3.1|4.9|3.5|0|
+peG12|Leche materna||70|1|6.9|4.4|0|
+peG13|Queso fresco de cabra||173|16.3|3.4|10.3|0|
+peG14|Queso fresco de vaca||264|17.5|3.3|20.1|0|
+peG15|Queso mantecoso||396|28|3.3|30|0|
+peG16|Queso parmesano duro||440|39.1|1.8|30.3|0|
+peG17|Yogurt de leche entera||61|3.5|4.7|3.3|0|
+peG18|Yogurt frutado de leche semidescremada||97|4.1|18.5|2.8|0.3|
+peG19|Yogurt frutado de leche descremada||95|4.4|19|0.2|0|
+peG20|Yogurt natural de leche descremada||56|5.7|7.7|0.2|0|
+peG21|Leche fresca de vaca, descremada||30|2.5|5|0|0|
+peG22|Leche parcialmente descremada sabor “chocolate” UHT||82|3|11.3|2.8|0|
+peG23|Queso andino||375|22.6|0.6|31.4|0|
+peG24|Queso Paria||298|19.2|0|24.5|0|
+peG25|Yogurt bebible descremado durazno con calcio||50|4.1|8.1|0.1|0|
+peG26|Yogurt bebible de fresa||78|2.7|14.5|1.2|0|
+peH1|Cerveza||36|0.3|5.1|0|0|
+peH2|Chicha de aguaje||54|0.4|11.2|0.8|0|
+peH3|Chicha de cebada||24|0.1|5.5|0.2|0|
+peH4|Chicha de jora||28|0.4|5.8|0.3|0|
+peH5|Chicha de maíz morado con azúcar||20|0|4.9|0|0|
+peH6|Chicha de maní||34|0.5|6.3|0.8|0|
+peH7|Chicha de pijuayo||47|0.8|10.6|0.1|0|
+peH8|Chicha de soya||41|0.6|9.1|0.2|0|
+peH9|Chicha de yuca (masato)||37|0.2|8.9|0.1|0|
+peH10|Coca Cola||39|0|10.5|0|0|
+peH11|Inca Kola||41|0|11|0|0|
+peH12|Bebida de soya||38|3|3.8|1.4|1.3|
+peH13|Té sin azúcar||1|0.1|0.2|0|0|
+peH14|Vino blanco (grado alcohólico: 12,0)||81|0|0|0|0|
+peH15|Vino tinto (grado alcohólico: 10,2)||69|0|0|0|0|
+peH16|Café sin azúcar||2|0.1|0.6|0|0|
+peJ1|Huevo de charapa||222|16.3|1.8|16|0|
+peJ2|Huevo de gallina, clara de||51|10.9|0.7|0.2|0|
+peJ3|Huevo de gallina entero, sancochado en agua||145|12.8|0|9.9|0|
+peJ4|Huevo de gallina entero, crudo||156|12.7|0|11.1|0|
+peJ5|Huevo de gallina, yema de||354|15.6|1.9|30.9|0|
+peJ6|Huevo de tortuga motelo||143|16.4|1.6|7.3|0|
+peJ7|Huevo de pata||166|13.1|2.3|11.1|0|
+peJ8|Huevo de pata, yema de||426|15.1|2.8|38.8|0|
+peJ9|Huevo de tortuga taricaya||178|15.1|2.9|11.3|0|
+peJ10|Huevo de gallina, clara sancochada en agua||55|11.9|0|0.3|0|
+peJ11|Huevo de gallina, yema sancochada en agua||360|16.3|0|32.1|0|
+peJ12|Huevo de codorniz, entero crudo||140|12.6|0|9.4|0|
+peJ13|Huevo de codorniz, entero sancochado en agua||168|12.7|0|12.4|0|
+peJ14|Huevo de codorniz, clara sancochada en agua||47|10.6|0|0.1|0|
+peK1|Azúcar granulada o refinada||384|0|99.2|0|0|
+peK2|Azúcar rubia||380|0|97.5|0|0|
+peK3|Chancaca||324|0|83.9|0|0|
+peK4|Miel de abeja||330|0|85.6|0|0.2|
+peK5|Miel de caña||282|0.3|72|0.2|0|
+peK6|Mermelada de durazno||196|0.6|50.7|0.1|0|
+peK7|Mermelada frutilla||229|0.4|59.4|0.2|0|
+peL1|Achiote seco||388|11.3|74.9|5.3|0|
+peL3|Azafrán sin cáscara (palillo fresco)||71|1.3|16.7|0.4|0|
+peL5|Cochayuyo fresco||20|1.7|4.7|0.4|2.2|
+peL6|Cocoa||404|19|47.8|17.1|0|
+peL7|Cominos||375|17.8|44.2|22.3|10.5|
+peL8|Extracto de algarrobo en polvo||340|12|65.8|3.2|0|
+peL9|Champiñones||22|3|5.6|0.4|3.9|
+peL10|Laurel||188|4.2|47.1|1.2|0|
+peL11|Pimienta negra||255|11|71|3.3|26.5|
+peL12|Té hojas secas||308|8|71.4|4|0|
+peL13|Yuyo fresco||41|2.1|8|0.1|0|
+peL14|Ají dulce seco, molido (paprika)||362|14.5|49.5|17.9|0|
+peL15|Algarrobina (líquida)||368|5.2|85.5|0.2|0|
+peL16|Anís, semilla||337|17.6|50|15.9|14.6|
+peL17|Caldo de res||40|1.2|3.3|2.4|0|
+peL18|Caldo de pollo, o gallina||89|0.2|0|9.8|0|
+peL19|Clavo de olor, molido||323|6|61.2|20.1|34.2|
+peL20|Canela, molida||261|3.9|79.9|3.2|54.3|
+peL21|Condimentos o especies molidas no especificadas||263|6.1|72.1|8.7|21.6|
+peL22|Cushuro o nostoc deshidratada (alga)||242|29|46.9|0.5|0|
+peL23|Levadura fresca para pan||113|13.4|14.2|0.3|0|
+peL24|Levadura seca||359|41.6|45.5|1.2|0|
+peL25|Nuez moscada, molida||440|5.8|49.3|36.3|20.8|
+peL26|Pimienta blanca||296|10.4|68.6|2.1|26.2|
+peL27|Salsa envasada, inglesa||67|0|19.5|0|0|
+peL28|Setas||19|2.3|6.5|0.1|4.4|
+peQ1|Al 110 maternizada||502|14|55.3|25|0|
+peQ2|Cerelac manzana||414|11|75.6|7.4|0|
+peQ3|Cerelac trigo||425|11.5|77.2|7.8|0|
+peQ4|Eledón maternizada||417|27.9|49.8|12|0|
+peQ5|Nan maternizada||509|11.4|57.7|26|0|
+peQ6|Nestúm cereal mixto||380|9.4|82.9|1.2|0|
+peQ7|Nestúm tres cereales||376|10.7|77.8|2.4|0|
+peQ8|Pelargón maternizada||458|16.5|59.6|17.1|0|
+peT1|Arveja partida, harina de||346|21.6|64.4|1.1|0|
+peT2|Arveja, fresca sin vaina||85|7.1|18.8|0.6|5.1|
+peT3|Arveja, seca sin cáscara||247|21.7|61.1|3.2|25.5|
+peT4|Arvejón||238|21.4|61.9|1.9|25.5|
+peT5|Frejol aguisho||231|22.7|59.1|1.6|24.9|
+peT6|Frejol amarillo común||232|21.1|61|1.5|25.1|
+peT7|Frejol bayo||244|20.3|59.5|2.2|21.4|
+peT8|Frejol bayo americano||232|20.3|61.5|1.5|24.9|
+peT9|Frejol zarandaja||236|21.7|60.3|1.8|24.5|
+peT10|Frejol bountiful bean||334|17.3|65.2|0.9|0|
+peT11|Frejol bush bean||227|24.2|56.8|1.6|24.9|
+peT12|Frejol caballero||267|22.9|58.3|1.5|15.2|
+peT13|Frejol caballero o blanco cocido||67|5.1|17.5|0.4|6.3|
+peT14|Frejol california||232|20.7|59.9|2.1|24.9|
+peT15|Frejol canario||236|21.9|60.1|2.1|25.1|
+peT16|Frejol canario cocido||43|5.2|15.5|0.5|10.4|
+peT17|Frejol canario, fresco (frejol verde)||102|9.7|29.6|0.6|14|
+peT18|Frejol canario serranito||238|19.2|63.3|1.8|24.9|
+peT19|Frejol caraotas||228|21.2|60|1.4|24.9|
+peT20|Frejol castilla||227|23.3|56.9|2.7|26.4|
+peT21|Frejol chavín||234|19.2|63.1|1.4|24.9|
+peT22|Frejol chiclayo||223|21.4|58.2|1.6|24.9|
+peT23|Frejol chiclayo dosmesino fresco||100|8.4|16.6|0.4|0|
+peT24|Frejol cocacho||230|21.3|60.8|1.2|24.9|
+peT25|Frejol dulce (ancash)||236|19.4|62.7|1.8|24.9|
+peT26|Frejol negro||270|18.2|63.4|1.3|15.2|
+peT27|Frejol nucya blanco||237|20|62.1|1.9|24.9|
+peT28|Frejol nucya plomo||233|19.8|62|1.6|24.9|
+peT29|Frejol palo||345|18.4|66.1|1.4|0|
+peT30|Frejol palo, fresco (lenteja verde)||82|7|23.2|0.8|10.7|
+peT31|Frejol panamito||235|21.5|60.7|1.7|24.9|
+peT32|Frejol plomo||236|20.1|62|1.8|24.9|
+peT33|Frejol pole bean||229|22.4|59.7|1.2|24.9|
+peT34|Frejol red kidney||270|19.2|62.6|1.2|15.2|
+peT35|Frejol shimpe fresco||51|3.7|9.1|0.1|0|
+peT36|Frejol soya||369|33.7|32.7|18.7|9.3|
+peT37|Frejol tarhui o chocho cocido con cáscara||140|11.6|9.5|8.6|2.8|
+peT38|Frejol tarhui o chocho, harina de||458|49.6|12.9|27.9|0|
+peT39|Frejol tarhui o chocho, seco||277|17.3|17.3|17.5|0|
+peT40|Frejol terciopelo||358|21|58.5|5.6|0|
+peT41|Frejol vacapaleta||226|18.3|60.1|2.4|24.9|
+peT42|Frejol white kidney||268|22.1|59.9|1.1|15.2|
+peT43|Garbanzo, cocido||127|6.9|27.8|2.5|7.6|
+peT44|Garbanzo||293|17.6|63.3|5.4|17.4|
+peT45|Guaba fresco||141|10.7|24|0.7|0|
+peT46|Guaba seco||346|20.3|63.3|2.1|0|
+peT47|Habas frescas, sin cáscara y sin vaina||134|11.3|25.9|0.8|4.2|
+peT48|Habas secas con cáscara cruda||340|23.8|60.1|1.5|0|
+peT49|Habas secas sin cáscara||233|25.9|55.3|2.4|25|
+peT50|Habas secas sin cáscara cocida||83|7.3|18.5|0.5|5.4|
+peT51|Habas, harina de||310|22.4|64.6|2.3|12.1|
+peT52|Lentejas chicas||211|22.6|61|1|30.5|
+peT53|Lentejas chicas cocidas||65|6.4|18.3|0.1|7.9|
+peT54|Lentejas grandes||214|23.2|61|1.1|30.5|
+peT55|Pallar morado||259|20|62.8|1.3|19|
+peT56|Pallar seco||253|20.4|61.4|1.2|19|
+peT57|Pallar sin cáscara||260|21.6|61.6|1.4|19|
+peT58|Pallar cocido, con cáscara||94|7.7|21.9|0.8|7|
+peT59|Arveja colantao, fresca||35|3.1|7.8|0.1|2|
+peT60|Arveja, harina de||306|19.9|67|2.4|13.7|
+peT61|Arveja verde partida sancochada||120|10.1|21.8|1.8|4.5|
+peT62|Caza o parka||342|25.1|58.6|2|0|
+peT63|Frejol bayo sancochado||111|9.8|24.3|0.9|7.3|
+peT64|Frejol castilla sancochado||119|10.1|22.7|1.8|5.6|
+peT65|Frejol chiclayo marron||334|22.6|58.4|2.1|0|
+peT66|Frejol chiclayo pindayllo||343|25.1|57|2.9|0|
+peT67|Frejol chiclayo rojo||335|21.8|58.8|2.5|0|
+peT68|Frejol de Iberia||343|22.7|62.3|1.3|0|
+peT69|Frejol negro sancochado||104|9.8|22.8|1.7|9.1|
+peT70|Frejol ñuña||271|19.1|64.6|1.2|16.7|
+peT71|Frejol panamito sancochado||106|9.5|25.4|1.4|10.3|
+peT72|Frejol soya, bebida (leche de soya UHT)||49|3|6|1.8|0|
+peT73|Frejol soya, cocido||176|15.3|11.1|9.2|0|
+peT74|Frejol soya, harina integral||359|37.4|26.4|23|17.2|
+peT75|Frejol soya, harina integral tostada||433|40.5|23.9|23.4|0|
+peT76|Frejol ucayalino||334|21.7|58.8|2.3|0|
+peT77|Frejol zarandaja sancochado||114|9.9|25.5|1|7.9|
+peT78|Gigante rojo, cáscara del grano||348|4.4|80.3|0.7|0|
+peT79|Gigante rojo, cáscara fresca del grano||125|2.7|28|0.2|0|
+peT80|Gigante rojo, pulpa fresca||166|16.3|25.7|0.6|0|
+peT81|Gigante rojo, pulpa seca||333|31.6|52.3|1.3|0|
+peT82|Hemico leguminoso||331|25.6|56.1|1.7|0|
+peT83|Pallar del río Manú||329|22|60.2|0.9|0|
+peT84|Poroto de cumbasa||357|22.5|57.3|5.5|0|
+peT85|Proteínas, (proteína de soya)||350|49.3|36|0.5|0|
+peU1|Arracacha o racacha||94|1.1|25.2|0.3|2.3|
+peU2|Ashipa||170|1.4|42.7|0.3|1.9|
+peU3|Camote amarillo sin cáscara||95|2|23.4|0|2.9|
+peU4|Camote blanco||114|1.7|28.3|0.1|0|
+peU5|Camote morado sin cáscara||105|1.4|25.7|0.3|0|
+peU6|Camote, harina de||341|2.1|84.3|0.9|3|
+peU7|Curao||62|1.6|14.7|0.1|0|
+peU8|Koshñipa||135|1.6|33.6|0.2|0|
+peU9|Kuros||93|1.8|22.6|0.2|0|
+peU10|Llacón||51|0.3|12.5|0.3|0|
+peU11|Maca (tubérculo seco)||301|11.8|66.3|1.6|0|
+peU12|Maca silvestre||69|3.5|13.2|1|0|
+peU13|Maca, afrechillo||316|10.5|73.4|0.6|0|
+peU14|Maca, almidón||350|6.1|80.1|1.2|0|
+peU15|Maca, pasta integral||310|14|68.4|1|0|
+peU16|Mashua||32|0.7|10.6|0.1|2.9|
+peU17|Olluco sin cáscara||59|1.1|14.3|0.1|0|
+peU18|Papa amarilla sin cáscara||101|2|23.3|0.4|0.4|
+peU19|Papa blanca||87|2.1|22.3|0.1|2.4|
+peU20|Papa chuño negro||333|4|79.4|0.2|0|
+peU21|Papa color morado deshidratada||324|8.7|74.1|0.2|0|
+peU22|Papa helada amarga||180|1.8|42.1|0.6|0|
+peU23|Papa huayro con cáscara||71|1.9|15.9|0.1|0|
+peU24|Papa moraya chuño pelado||323|1.9|77.7|0.5|0|
+peU25|Papa seca||322|8.2|72.8|0.7|0|
+peU26|Papa, harina de||308|6.4|77.1|0.4|5.9|
+peU27|Papas deshidratadas con lejía||319|8|73.1|0.3|0|
+peU28|Pituca o taro||82|1.6|23.2|0.5|4.1|
+peU29|Pituca, harina de||342|8.1|78.6|0.3|0|
+peU30|Radiche||77|1.8|18.6|0.1|0|
+peU31|Betarraga||18|2|5.4|0.3|2.7|
+peU32|Sachapapa||96|1.8|23.5|1.5|4.1|
+peU33|Sachapapa blanca, bulbo||126|2.5|29.4|0.1|0|
+peU34|Yuca amarilla fresca sin cáscara||147|0.6|39.1|0.2|1.8|
+peU35|Yuca asada||168|0.6|44.4|0.3|1.8|
+peU36|Yuca blanca fresca sin cáscara||115|0.7|31.8|0.5|3.5|
+peU37|Yuca blanca sancochada||136|0.5|36.4|0.2|1.8|
+peU38|Yuca, harina de||333|0.3|82.2|0.1|0.1|
+peU39|Achira blanca (rizoma, raíz)||96|1.4|23.8|0.1|0|
+peU40|Achira morada (rizoma, raíz)||94|1.4|23.2|0.1|0|
+peU41|Camote de Huarayoc||106|1.6|26.1|0.2|0|
+peU42|Camote deshidratado||333|3.7|82.4|0.7|0|
+peU43|Camote deshidratado tratado con lejía||327|5.3|79.6|0.8|0|
+peU44|Cushusho (tubérculo)||287|16.3|61.9|0.5|0|
+peU45|Dale - Dale (tubérculo)||115|4.3|26.5|0.2|0|
+peU46|Iguana papa (tubérculo)||77|5|15.3|0.2|0|
+peU47|Maca, harina de||328|8.7|78.9|4.1|8.6|
+peU48|Nopu - zumaca (tubérculo)||143|7.1|31.1|0.4|0|
+peU49|Oca deshidratada (ccaya)||311|4.3|75.4|1.1|0|
+peU50|Oca sin cáscara||53|0.7|15.6|0|2.4|
+peU51|Oca variedad nativa ccaya oga con cáscara||29|0.8|15.4|0.4|9.2|
+peU52|Oca variedad nativa garwuaricra con cáscara||28|0.9|13.5|0.4|7.6|
+peU53|Papa canchan||66|2.4|19.1|0.1|4.7|
+peU54|Papa, chuño negro, harina de||322|5.8|75.6|0.1|0|
+peU55|Papa moraya, harina de||332|2.3|80.6|0.1|0|
+peU56|Papa negra andina||63|1.8|16.2|0.4|2.6|
+peU57|Papa sin cáscara, variedad amarilis||64|2.1|15.4|0.1|1.1|
+peU58|Papa sin cáscara, variedad huevo de indio||84|2.1|21.1|0.2|1.9|
+peU59|Papa sin cáscara, variedad tumbay||86|2|21.5|0.1|1.7|
+peU60|Papa sin cáscara, variedad única||77|2.3|19|0.2|1.9|
+peU61|Papa sin cáscara, variedad Yungay||86|2.1|19.9|0.1|0|
+peU62|Papa variedad nativa capulí con cáscara||115|1.2|31.5|0.3|4.3|
+peU63|Papa variedad nativa caramarquina con cáscara||98|1.7|27.5|0.3|5|
+peU64|Papa variedad nativa chimbina amarilla con cáscara||68|2.3|21|0.2|6.2|
+peU65|Papa variedad nativa huagalina con cáscara||54|2.4|18.3|0.2|7.1|
+peU66|Papa variedad nativa hualash con cáscara||54|2|17.6|0.4|6.6|
+peU67|Papa variedad nativa huayro con cáscara||76|1.7|21.8|0.2|4.5|
+peU68|Papa variedad nativa huevo de toro con cáscara||72|2.4|22.4|0.3|6.8|
+peU69|Papa variedad nativa limeña con cáscara||68|2.5|20.9|0.3|6.3|
+peU70|Papa variedad nativa maga blanca con cáscara||65|3|18.9|0.3|5.4|
+peU71|Papa variedad nativa peruanita con cáscara||78|2|22.4|0.3|5.1|
+peU72|Papa variedad nativa puca pampamachay con cáscara||81|2|24.8|0.2|6.4|
+peU73|Papa variedad nativa puca pishgosh con cáscara||99|1.9|27.5|0.5|5|
+peU74|Papa variedad nativa quinuapa tulum con cáscara||70|1.9|21.8|0.5|6.7|
+peU75|Papa variedad nativa sapa negra con cáscara||72|2.2|22.6|0.3|6.9|
+peU76|Papa variedad nativa yana shaque con cáscara||108|1.8|29.1|0.4|4.5|
+peU77|Quillu uncucha (tubérculo)||146|4.5|34.3|0.2|0|
+peU78|Sachapapa, bulbo aéreo||138|2.3|32|0.3|0|
+peU79|Tallapaqui culli (tubérculo)||72|2|16.9|0.2|0|
+peU80|Tallapaqui yurak (tubérculo)||88|2|21.2|0.1|0|
+peU81|Yuca de moja||160|1.5|40.2|0.2|0|
